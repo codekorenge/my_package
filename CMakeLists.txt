@@ -23,7 +23,7 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 
-
+# Coppies launch dir into the installation dir when a user runs make install (or cmake --install).
 install (DIRECTORY launch
   DESTINATION share/${PROJECT_NAME}
 )
